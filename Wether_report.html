@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e0f7fa;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #00796b;
+            color: #fff;
+            padding: 30px 0 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+        }
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 40px 0;
+        }
+        section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 30px 25px;
+            margin-bottom: 30px;
+            width: 350px;
+            text-align: center;
+        }
+        #location-input {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        #city {
+            padding: 10px;
+            border: 1px solid #b2dfdb;
+            border-radius: 5px;
+            font-size: 1em;
+            width: 180px;
+        }
+        #get-weather {
+            padding: 10px 18px;
+            background: #00796b;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        #get-weather:hover {
+            background: #004d40;
+        }
+        #weather-data {
+            margin-top: 15px;
+            font-size: 1.1em;
+            color: #333;
+        }
+        footer {
+            background: #004d40;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        footer a {
+            color: #b2dfdb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Weather Report</h1>
+        <p>Get the latest weather updates for your location.</p>
+    </header>
+    <main>
+        <section id="weather-report">
+            <h2>Current Weather</h2>
+            <div id="weather-data">
+                <p>Enter a city name below to see the weather report.</p>
+            </div>
+        </section>
+        <section id="location-input">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button id="get-weather">Get Weather</button>
+        </section>
+        <div id="weather-map" style="margin-top:20px;">
+    <iframe 
+        src="https://openweathermap.org/weathermap?basemap=map&cities=true&layer=temperature&lat=20&lon=78&zoom=5"
+        width="400" 
+        height="250" 
+        frameborder="0" 
+        style="border:0; border-radius:10px;">
+    </iframe>
+    <p style="font-size:0.9em; color:#555;">Interactive weather map powered by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></p>
+</div>
+    </main>
+    <footer>
+        <p>Powered by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></p>
+    </footer>
+</body>
+</html>
